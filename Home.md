@@ -3,7 +3,7 @@ Welcome to the AngularJS_OData_HTTPGET Project!
 This Repository contains everything you need for creating your
 AngularJS SPA application, connected to an OData RESTful Web API service.
 
-This App takes just 10 minutes to be built, and look as follows:
+This App takes just 10 minutes to be built, and looks as follows:
 ![App preview](http://carmelwebapi.somee.com/AngularJS/Contents/Images/AppPreview.png)
 
 
