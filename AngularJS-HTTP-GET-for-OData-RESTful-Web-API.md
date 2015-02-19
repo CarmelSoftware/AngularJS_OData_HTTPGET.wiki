@@ -1,4 +1,5 @@
 Welcome to the AngularJS_OData_HTTPGET Project!
+by Carmel Schvartzman
 
 This Repository contains everything you need for creating your
 AngularJS SPA application, connected to an OData RESTful Web API service.
